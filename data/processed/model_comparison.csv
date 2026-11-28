@@ -1,0 +1,5 @@
+Algorithm,Accuracy (%)
+Baseline,54.44
+Logistic Regression,47.58
+Random Forest,46.77
+Decision Tree,45.56
